@@ -1,0 +1,12 @@
+name: hello
+on: 
+    push
+jobs:
+    say-hello:
+        runs-on: ubuntu-latest
+        steps:
+            - name: checkout my code
+              uses: actions/checkout@v4
+
+            - name: say hello
+              run: echo "Hello, world!"
