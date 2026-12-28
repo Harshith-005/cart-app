@@ -1,6 +1,13 @@
 name: hello
 on: 
-    push
+    push:
+        branches: main
+        paths-ignore: README.md
+    
+    pull_request:
+        branches: main
+    workflow_dispatch:
+
 jobs:
     say-hello:
         runs-on: ubuntu-latest
